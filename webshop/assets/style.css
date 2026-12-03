@@ -1,0 +1,20 @@
+/* Farben: Ozeanblau, Mandarine, Limette. Kontraste: Text 9,5:1 – Mandarine 6:1 – Limette 8,6:1 – Button-Text 8,8:1 */
+:root { --bg: #0a3f6b; --box: #0e2f52; --text: #f8efe4; --orange: #ffb066; --lime: #c8f560; --dark: #14233a; --line: #5f86ad; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; line-height: 1.6; background: var(--bg); color: var(--text); }
+header, main, footer { max-width: 60rem; margin: auto; padding: 1rem; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+header img { height: 48px; }
+nav a { color: var(--text); margin-right: 1rem; }
+a { color: var(--lime); }
+h2 { color: var(--orange); }
+img { max-width: 100%; }
+:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+button { background: var(--orange); color: var(--dark); border: 0; padding: .6rem 1.2rem; font-size: 1rem; font-weight: bold; cursor: pointer; }
+input, textarea { display: block; width: 100%; max-width: 30rem; padding: .5rem; font-size: 1rem; margin-bottom: 1rem; }
+td, th { border: 1px solid var(--line); padding: .4rem; text-align: left; }
+table { border-collapse: collapse; }
+footer { border-top: 1px solid var(--line); font-size: .9rem; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; background: var(--orange); color: var(--dark); padding: .5rem; }
+#cookie { position: fixed; bottom: 1rem; left: 1rem; right: 1rem; max-width: 36rem; margin: auto; background: var(--box); border: 2px solid var(--lime); padding: 1rem; }
+.link { background: none; border: 0; padding: 0; color: var(--lime); text-decoration: underline; font: inherit; font-weight: normal; cursor: pointer; }

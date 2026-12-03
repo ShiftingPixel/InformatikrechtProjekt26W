@@ -1,0 +1,13 @@
+# Task Drop Games GmbH – Nutzungsvorbehalt für Text- und Data-Mining (§ 42h Abs. 6 UrhG)
+User-agent: *
+Content-Signal: ai-train=no, search=yes, ai-input=no
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
