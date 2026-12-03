@@ -1,5 +1,7 @@
 /* Farben: Ozeanblau, Mandarine, Limette. Kontraste: Text 9,5:1 – Mandarine 6:1 – Limette 8,6:1 – Button-Text 8,8:1 */
 :root { --bg: #0a3f6b; --box: #0e2f52; --text: #f8efe4; --orange: #ffb066; --lime: #c8f560; --dark: #14233a; --line: #5f86ad; }
+@font-face { font-family: 'Press Start 2P'; src: url(fonts/PressStart2P-Regular.ttf); font-display: swap; }
+h1 { font-family: 'Press Start 2P', system-ui, sans-serif; font-size: 1.4rem; line-height: 1.5; }
 body { margin: 0; font-family: system-ui, Arial, sans-serif; line-height: 1.6; background: var(--bg); color: var(--text); }
 header, main, footer { max-width: 60rem; margin: auto; padding: 1rem; }
 header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
